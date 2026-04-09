@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(zip -r /Users/simonandrejcak/Desktop/esg/esg-theme-updated.zip esg-theme/)",
+      "Bash(python3 -c ':*)"
+    ]
+  }
+}
